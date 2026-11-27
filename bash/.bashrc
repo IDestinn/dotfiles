@@ -17,3 +17,5 @@ export PATH="$PATH:/home/destinn/.local/bin"
 alias happ='/home/destinn/.local/bin/happ'
 
 eval "$(fzf --bash)"
+
+eval "$(ssh-agent -s)"
