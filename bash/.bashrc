@@ -8,6 +8,8 @@
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
 alias vim='nvim'
+alias dc='cd'
+alias m='man'
 PS1='[\u@\h \W]\$ '
 EDITOR='nvim'
 
