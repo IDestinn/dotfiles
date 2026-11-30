@@ -1,0 +1,41 @@
+[window]
+padding = { x = 14, y = 12 }
+opacity = 0.97
+
+[font]
+normal = { family = "Noto Sans Mono", style = "Regular" }
+size = 11.0
+
+# Copy the configuration below and add it to your
+# ~/.config/alacritty/alacritty.toml file
+
+# Colors (Root Loops)
+# via https://rootloops.sh?sugar=8&colors=5&sogginess=4&flavor=2&fruit=3.8&milk=0.99
+
+[colors.primary]
+background = '#202211'
+foreground = '#d6dbb6'
+
+[colors.cursor]
+text = '#202211'
+cursor = '#a0a773'
+
+[colors.normal]
+black = '#353820'
+red = '#dc9b90'
+green = '#84bf90'
+yellow = '#c3ac70'
+blue = '#9cacdd'
+magenta = '#d099ca'
+cyan = '#73bbc8'
+white = '#a0a773'
+
+[colors.bright]
+black = '#5b5f3a'
+red = '#e7b7ae'
+green = '#9dd4a7'
+yellow = '#d7c28a'
+blue = '#b6c3e8'
+magenta = '#ddb5d9'
+cyan = '#8fd1dd'
+white = '#cad0a4'
